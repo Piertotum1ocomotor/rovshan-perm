@@ -8,7 +8,7 @@
 <meta name="description" content="Персональные и парные тренировки в Drive Fitness «Колизей» на Ленина, 60. Первое занятие — 1 000 ₽ за 60 минут. Запись напрямую у Ровшана.">
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="main.css?v=10">
+<link rel="stylesheet" href="main.css?v=11">
 </head>
 <body id="home">
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -20,8 +20,6 @@
 <symbol id="belt" viewBox="0 0 40 40"><path d="M3 11q17 5 34 0v7l-14 3m-6 0L3 18zm12 6 9-1-1 7h-6zM16 21 4 29l6 4 9-10m5-2 12 8-6 4-9-10m6 6 4-3"/></symbol>
 <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
 <symbol id="tick" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
-<clipPath id="shape" clipPathUnits="objectBoundingBox"><path transform="scale(.00176678445,.00130208333)" d="M257 157 C252 107 259 99 272 90 Q288 74 314 76 C351 79 363 107 357 156 C371 145 367 173 358 184 L351 188 345 206 344 231 Q391 248 408 258 Q427 270 443 299 Q451 308 452 320 Q476 337 482 366 Q493 379 490 404 Q491 437 477 468 L464 514 Q466 523 455 534 Q442 564 424 577 L432 611 439 768H186L191 640 182 627 193 598 Q177 591 166 570 Q83 515 72 488 Q43 447 46 430 Q56 396 70 380 Q77 365 115 325 L144 290 Q162 260 180 259 L190 260 Q205 245 258 226 L267 217 267 190 Q261 188 258 180 Q244 151 257 157Z M121 421 L139 420 Q164 387 181 388 Q197 413 216 522 L192 541 143 487 Q137 450 121 421Z M409 498 L425 498 435 475 442 398 Q435 391 414 369 Q398 394 409 498Z" clip-rule="evenodd"/></clipPath>
-<filter id="speed" x="-70%" y="-10%" width="240%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="50 2.8"/></filter>
 </svg>
 <div class="opening">
 <header><div class="wrap head">
@@ -32,8 +30,8 @@
 </div></header>
 
 <section class="cover">
-<div class="motion" aria-hidden="true"><div class="smear"></div><div class="light"></div></div>
-<div class="picture"><img src="rovshan.png" width="566" height="768" alt="Ровшан Агабалаев в зале Drive Fitness" fetchpriority="high"></div>
+<div class="motion" aria-hidden="true"></div>
+<div class="picture"><img src="squat.webp" width="1600" height="1432" alt="Ровшан Агабалаев со штангой на соревнованиях по пауэрлифтингу" fetchpriority="high"></div>
 <div class="grain"></div>
 <div class="wrap hero">
 <div class="eyebrow">Персональный тренер в Перми</div>
@@ -49,6 +47,7 @@
 <div aria-live="polite" class="prizes">
 <div><svg><use href="#cup"/></svg><div><b>Чемпион Пермского края</b><span>Троеборье до 83 кг · 2021</span></div></div>
 <div hidden><svg><use href="#bar"/></svg><div><b>МСМК</b><span>Пауэрлифтинг и жим лёжа</span></div></div>
+<div hidden><svg><use href="#cup"/></svg><div><b>Первое место WRPF</b><span>640 кг в категории до 75 кг</span></div></div>
 <div hidden><svg><use href="#belt"/></svg><div><b>Чёрный пояс</b><span>Карате киокушинкай</span></div></div>
 <div hidden><svg><use href="#bar"/></svg><div><b>660 кг в сумме</b><span>Присед, жим и тяга · 2021</span></div></div>
 </div>
@@ -63,17 +62,42 @@
 <p>Я работаю персональным тренером более 3 лет. Окончил Drive University, школу тренеров сети Drive Fitness, по программе «Персональный фитнес-тренер».</p>
 <p>Карате научило меня замечать, как меняется движение от положения стоп и корпуса. В пауэрлифтинге я научился подбирать вес так, чтобы техника сохранялась до последнего повторения.</p>
 <p>На тренировке объясню, зачем вам каждое упражнение. Если с первого раза не получится, разберём движение по шагам и попробуем вместе. Переспрашивать можно сколько угодно.</p>
-<h3 class="eyebrow" id="achievements">Мои достижения</h3>
-<p>У меня чёрный пояс по карате киокушинкай. В 2013 году я взял бронзу на чемпионате Пермского края в дисциплине «кумитэ» (категория Б, до 70&nbsp;кг).</p>
-<p>Я мастер спорта международного класса (МСМК) по пауэрлифтингу и жиму лёжа. В 2021 году выиграл чемпионат Пермского края по классическому троеборью в категории до 83&nbsp;кг. Мой результат — 660&nbsp;кг в сумме.</p>
-<div class="records"><span><b>250 кг</b>присед</span><span><b>180 кг</b>жим лёжа</span><span><b>230 кг</b>тяга</span></div>
+<a class="textlink" href="#achievements">Мои достижения и видео ↓</a>
 </div>
 <div class="steps tile" id="first"><div class="eyebrow">60 минут в зале</div><h2>Первая тренировка</h2>
 <details open><summary>До встречи</summary><p>Если пока нет абонемента, уточните в клубе условия гостевого визита. Возьмите сменные кроссовки, удобную форму и воду. Приходите за 10–15 минут, чтобы переодеться. Встречу вас у стойки клуба и покажу, куда идти. С учётом переодевания заложите на визит около полутора часов.</p></details>
 <details><summary>Знакомство и разминка</summary><p>Обсудим вашу цель, график и прошлый опыт. Скажите, если есть ограничения или какие-то движения вызывают дискомфорт. Начнём с лёгкой разминки, чтобы выбрать подходящий темп.</p></details>
 <details><summary>Упражнения в вашем темпе</summary><p>Покажу упражнение, помогу настроить тренажёр и посмотрю, как вы выполняете движение. Если что-то непонятно, покажу с другого ракурса. В любой момент можно сказать «стоп». Сделаем паузу, уменьшим вес или поменяем упражнение.</p></details>
 <details><summary>Итог и план следующего занятия</summary><p>Запишем упражнения, настройки и рабочие веса. Обсудим, что можно повторять самостоятельно, как часто встречаться и какой показатель будем отслеживать.</p></details>
-<p class="first-note">Можно прийти один раз. Продолжать ли занятия, вы решите после встречи.</p></div></section><section id="cases" class="stories"><div class="wrap"><div class="eyebrow">Мой подход</div><h2>С какой задачей <em>вы пришли?</em></h2></div><div class="story-grid">
+<p class="first-note">Можно прийти один раз. Продолжать ли занятия, вы решите после встречи.</p></div></section><section class="meet" id="achievements" aria-labelledby="meet-title">
+<div class="split meet-top">
+<a class="shot ceremony" href="podium.webp" data-caption="Награждение в Перми · Первое место в категории до 75 кг" aria-label="Открыть фото награждения">
+<img loading="lazy" src="podium.webp" alt="Ровшан на первой ступени пьедестала с медалью и дипломом">
+<span class="expand" aria-hidden="true">↗</span></a>
+<div class="tile medals">
+<div class="eyebrow">Мои достижения</div>
+<h2 id="meet-title">Спорт в <em>моей жизни</em></h2>
+<p>У меня чёрный пояс по карате киокушинкай. В 2013 году я взял бронзу на чемпионате Пермского края по кумитэ в категории до 70&nbsp;кг.</p>
+<p>В пауэрлифтинге и жиме лёжа я мастер спорта международного класса. В 2021 году я выиграл чемпионат Пермского края по классическому троеборью в категории до 83&nbsp;кг. Моя сумма — 660&nbsp;кг.</p>
+<p>В 2023 году на турнире WRPF в Перми выступал в категории до 75&nbsp;кг. Присел с 230&nbsp;кг, выжал 160&nbsp;кг и поднял 250&nbsp;кг в становой тяге. В сумме — 640&nbsp;кг и первое место.</p>
+<div class="proof">
+<a class="shot" href="cert.webp" data-caption="Сертификат WRPF · Мастер спорта международного класса по пауэрлифтингу"><img src="cert.webp" alt="" loading="lazy"><span>Сертификат МСМК</span><b aria-hidden="true">↗</b></a>
+<a class="shot" href="diploma.webp" data-caption="Диплом WRPF · Первое место в категории до 75 кг"><img src="diploma.webp" alt="" loading="lazy"><span>Диплом за 1-е место</span><b aria-hidden="true">↗</b></a>
+</div></div></div>
+<div class="clips" aria-label="Видео с соревнований">
+<a class="shot clip" href="lift.mp4" data-caption="Ровшан выполняет приседание со штангой на соревнованиях" aria-label="Смотреть видео «Приседание»">
+<img src="lift.webp" loading="lazy" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></svg></span><span class="clip-label">Приседание<small>0:12</small></span></a>
+<a class="shot clip" href="bench.mp4" data-caption="Жим штанги лёжа на турнире WRPF в Перми" aria-label="Смотреть видео «Жим лёжа»">
+<img src="bench.webp" loading="lazy" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></svg></span><span class="clip-label">Жим лёжа<small>0:06</small></span></a>
+<a class="shot clip" href="deadlift.mp4" data-caption="Становая тяга на турнире WRPF в Перми" aria-label="Смотреть видео «Становая тяга»">
+<img src="deadlift.webp" loading="lazy" alt=""><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></svg></span><span class="clip-label">Становая тяга<small>0:15</small></span></a>
+</div></section>
+<dialog id="viewer" aria-labelledby="caption">
+<div class="viewer-bar"><span id="caption" aria-live="polite"></span><button type="button" aria-label="Закрыть просмотр" autofocus>×</button></div>
+<div class="screen"></div>
+<div class="switch"><button type="button" aria-label="Предыдущий материал">←</button><span></span><button type="button" aria-label="Следующий материал">→</button></div>
+</dialog>
+<section id="cases" class="stories"><div class="wrap"><div class="eyebrow">Мой подход</div><h2>С какой задачей <em>вы пришли?</em></h2></div><div class="story-grid">
 <article class="story">
 <div class="photo"><img src="start.jpg?v=10" width="1200" height="800" alt="Приседание до скамьи без дополнительного веса" loading="lazy"><span>Первый раз в зале</span></div>
 <div class="story-body">
@@ -122,7 +146,7 @@
 <div class="inquiry">
 <div><div><h3>Первое занятие</h3><p>Индивидуально · скидка 50%</p></div><strong>1&nbsp;000&nbsp;₽</strong></div>
 <div><div><h3>Разовое занятие</h3><p>Один на один с тренером</p></div><strong>2&nbsp;000&nbsp;₽</strong></div>
-<div><div><h3>Блоки на 8 и 12 занятий</h3><p>8 занятий — 1 месяц, 12 занятий — 6 недель.<br>Занятие в блоке дешевле разового.</p></div><a class="textlink" href="https://t.me/RovshanAgabalaev?text=%D0%A0%D0%BE%D0%B2%D1%88%D0%B0%D0%BD%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D1%8F%D1%82%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B0%208%20%D0%B8%2012%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9%3F" target="_blank" rel="noopener">Узнать цену</a></div>
+<div><div><h3>Блоки на 8 и 12 занятий</h3><p>8 занятий — 4 недели, 12 занятий — 6 недель.<br>Занятие в блоке дешевле разового.</p></div><a class="textlink" href="https://t.me/RovshanAgabalaev?text=%D0%A0%D0%BE%D0%B2%D1%88%D0%B0%D0%BD%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D1%8F%D1%82%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%20%D0%BD%D0%B0%208%20%D0%B8%2012%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B9%3F" target="_blank" rel="noopener">Узнать цену</a></div>
 <div><div><h3>Сплит-тренировка</h3><p>Занятие вдвоём с одним тренером</p></div><a class="textlink" href="https://t.me/RovshanAgabalaev?text=%D0%A0%D0%BE%D0%B2%D1%88%D0%B0%D0%BD%2C%20%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%82%D0%B8%D0%BC%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%D0%B4%D0%B2%D0%BE%D1%91%D0%BC.%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D1%81%D0%BF%D0%BB%D0%B8%D1%82-%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%3F" target="_blank" rel="noopener">Узнать цену</a></div>
 </div>
 <div class="consult" id="consult">
@@ -145,7 +169,7 @@
 <p>Сравниваем подходы с одинаковой амплитудой и временем отдыха. Если прогресса нет, обсудим, что мешает, изменим нагрузку или график и определим дату следующей проверки.</p></details>
 <details><summary>Как прийти без абонемента?</summary><p>В Drive Fitness есть гостевой визит. Перед записью уточните в клубе, на каких условиях он доступен и можно ли в этот день провести персональную тренировку. Для регулярных занятий нужен абонемент — от&nbsp;1&nbsp;900&nbsp;₽ в месяц.</p></details>
 <details id="reschedule"><summary>Как перенести занятие? Оно не сгорит?</summary><p>Напишите мне в Telegram или позвоните минимум за 24 часа до начала. Подберём другое время, занятие не сгорит. Если опаздываете, дайте знать сразу. По возможности сохраняйте привычный ритм занятий — так проще следить за прогрессом.</p></details>
-<details><summary>Сколько действует блок тренировок?</summary><p>Блок из 8 занятий действует один месяц, из 12 занятий — шесть недель. Если удобно тренироваться дважды в неделю, заранее подберём дни с учётом вашего графика. Каждое занятие длится 60 минут.</p></details>
+<details><summary>Сколько действует блок тренировок?</summary><p>Блок из 8 занятий действует 4 недели, из 12 занятий — 6 недель. Если удобно тренироваться дважды в неделю, заранее подберём дни с учётом вашего графика. Каждое занятие длится 60 минут.</p></details>
 <details><summary>Можно заниматься вдвоём с разным уровнем подготовки?</summary><p>Да. У каждого будут свои упражнения и рабочие веса. За час я успеваю проверить технику обоих, пока вы по очереди выполняете подходы. Приходите со своим партнёром. Абонемент в клуб понадобится каждому.</p></details>
 <details><summary>Проводите тренировки онлайн?</summary><p>Занятия проходят очно в Перми, в Drive Fitness «Колизей». По телефону или в Telegram можно познакомиться, обсудить цель и выбрать время. В стоимость входит только работа в зале.</p></details>
 </div></section><section class="club" id="club"><div class="wrap split">
@@ -160,6 +184,48 @@
 </div></section>
 </main>
 <script>
+const viewer=document.querySelector('#viewer');
+const shots=Array.from(document.querySelectorAll('.shot'));
+const screenBox=viewer.querySelector('.screen');
+const caption=viewer.querySelector('#caption');
+const [closeViewer,prevShot,nextShot]=viewer.querySelectorAll('button');
+let activeShot=0;
+function clearShot(){
+ const film=screenBox.querySelector('video');
+ if(film){film.pause();film.removeAttribute('src');film.load()}
+ screenBox.replaceChildren();
+}
+function showShot(n){
+ clearShot();
+ activeShot=(n+shots.length)%shots.length;
+ const item=shots[activeShot],isVideo=item.classList.contains('clip');
+ caption.textContent=item.dataset.caption;
+ viewer.querySelector('.switch span').textContent=(activeShot+1)+' / '+shots.length;
+ const media=document.createElement(isVideo?'video':'img');
+ if(isVideo){
+   media.controls=true;media.playsInline=true;media.poster=item.querySelector('img').src;
+   media.setAttribute('aria-label',item.dataset.caption);
+ }else media.alt=item.dataset.caption;
+ media.src=item.href;
+ screenBox.append(media);
+ if(!viewer.open)viewer.showModal();
+ if(isVideo)media.play().catch(()=>{});
+}
+shots.forEach((item,i)=>item.addEventListener('click',e=>{
+ if(!viewer.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();showShot(i);
+}));
+closeViewer.onclick=()=>viewer.close();
+prevShot.onclick=()=>showShot(activeShot-1);
+nextShot.onclick=()=>showShot(activeShot+1);
+viewer.addEventListener('close',clearShot);
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+viewer.addEventListener('keydown',e=>{
+ if(e.target.tagName==='VIDEO')return;
+ if(e.key==='ArrowLeft')showShot(activeShot-1);
+ if(e.key==='ArrowRight')showShot(activeShot+1);
+});
+
 document.querySelectorAll('.story-toggle').forEach(button=>{
  const panel=document.getElementById(button.getAttribute('aria-controls'));
  function setOpen(open){
