@@ -189,6 +189,7 @@ summary{font-size:1rem;padding-block:17px}
 .story p,.faq p,.fine{color:var(--dim)}
 /* Keep the shared rows in step when two or more plans are open. */
 .story-body>p{margin:15px 0 20px}
+.story-body>p>b{display:block;color:var(--accent);margin-bottom:6px;font-weight:750}
 .story-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;gap:10px;text-align:left;border-top:1px solid var(--line);background:none;padding:20px 0;font-size:clamp(1rem,1.18vw,1.43rem);line-height:1.4;font-weight:780}
 .story-toggle:after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(var(--accent),var(--accent)) center/100% 2px no-repeat,linear-gradient(var(--accent),var(--accent)) center/2px 100% no-repeat}
 .story-toggle[aria-expanded="true"]:after{background-size:100% 2px,0 0}
